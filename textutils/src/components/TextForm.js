@@ -15,6 +15,12 @@ export default function TextForm(props) {
     setTest(newText)
   }
 
+  const handClearClick =()=>{
+    // console.log("uapper case was clicked" + text);
+    let newText = '';
+    setTest(newText)
+  }
+
   const handleOnChange =(event)=>{
     // console.log("On change");
     setTest(event.target.value);
@@ -30,6 +36,7 @@ export default function TextForm(props) {
           </div>
           <button className="btn btn-primary mx-1" onClick={handleUpClick}>Convert to uapper case</button>
           <button className="btn btn-primary mx-1" onClick={handleLowClick}>Convert to lower case</button>
+          <button className="btn btn-primary mx-1" onClick={handClearClick}>Clear text</button>
       </div>
       <div className="container my-3">
         <h2>Your text summary</h2>
